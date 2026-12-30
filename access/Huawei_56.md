@@ -94,3 +94,21 @@
     (config)#interface eth 0/2
     display port ddm-info 1
   ```
+## Додати VLAN на UP-link інтерфейс
+    config
+    config#port vlan 600 0/2 0
+        0/2 0 - це номер інтерфейсу, зазвичай їх 4, а активний лише 1, перевірити це можна виконавши display vlan x, (де х - це будь-який інший B2B vlan)
+        Зазвичай ця команда не перетирає інші VLAN`и, але краще спочатку прописати на неактивний UP-link, та перевірити командою display current-configuration
+
+
+
+
+
+
+
+
+
+
+
+
+
